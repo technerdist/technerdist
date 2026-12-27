@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Stardust mask</title>
+  <rect width="64" height="64" rx="12" fill="#000"/>
+  <path d="M6 26 16 31 23 38 30 38.5 21 45 14 60 9 60Z" fill="#a9a9a9"/>
+  <path d="M6 26 12 28.800 16 40 11 60 9 60Z" fill="#6f6f6f"/>
+  <path d="M15 8 39 21 39 33 11 23Z" fill="#f2f2f2"/>
+  <path d="M39 21 58 8 60 20 39 33Z" fill="#b4b4b4"/>
+  <path d="M37.500 36 43 53 25 49Z" fill="#fff"/>
+  <path d="M37.500 36 43 53 37 51.700Z" fill="#8c8c8c"/>
+  <path d="M46 34.500 56 27 53 36 45.500 41Z" fill="#8c8c8c"/>
+  <path d="M33 54 37.500 55 31 62 27.500 62Z" fill="#c9c9c9"/>
+  <circle cx="28.500" cy="33.300" r="2.500" fill="#fff"/>
+</svg>
